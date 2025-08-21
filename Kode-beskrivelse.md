@@ -32,7 +32,7 @@ Hvis data liste er åben for, ellers så prøv at sende data liste igen.
 * Hvis der ikke er data, sendes til frontpage.
 * Hvis der er data findes nyt frem og sendes videre.
 
-# Træffelse mellem muligheder (switch og generelt)
+# Vælg mellem muligheder (switch og generelt)
 
 ### Hvad drejer det sig om?
 Det går ud på at vælge data ud fra faste lister, eksempel på det kan være at følge en eventlist.
