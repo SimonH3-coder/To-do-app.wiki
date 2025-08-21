@@ -30,7 +30,7 @@ Hvis data liste er åben for, ellers så prøv at sende data liste igen.
 Er der data, sendes til frontpage
 Hvis der ikke er data, laves en ny list
 Hvis der ikke er data, sendes til frontpage.
-Hvis der er data find nyt frem og sendes videre.
+Hvis der er data findes nyt frem og sendes videre.
 
 # Træffelse mellem muligheder (switch og generelt)
 
