@@ -100,7 +100,7 @@ Når brugeren trykker + tegn vise todo list.
 Hvad er det for en list
 
 ### Input.
-Nyt data med skift til burgeren og mulighed for at ændre. Skifter fra lys til mørke på skærmen.
+Nyt data med skift til brugeren og mulighed for at ændre. Skifter fra lys til mørke på skærmen.
 
 ### Knappen.
 Venter på at  brugeren trykker på knappen.
