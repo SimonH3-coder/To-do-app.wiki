@@ -56,6 +56,58 @@ Der er tre måder at tænke kode på - data, derfor vurdere eller tilføje dat, 
 Det er vigtig der beskrives og hvordan det virker.
 Denne metode bruges bl.a. i pseudokode (som f.eks. er en opskrift på hvad koden skal gøre) og er en del af et program, hvor vi kontroller, hvad der foregår, når brugeren anvender det. 
 
+# De enkel knapper og funktioner  i todo app.
+
+## Slet list knap.
+Hvad er for er det for en liste.
+
+### Oplysninger.
+Hvor slettes den fra og hvor slettes dataen.
+
+### Funktion.
+Funktion slet liste.
+
+### Mono opdateres.
+Brugeren kan se den data der slette.
+
+
+## Edith list knap.
+Kontroller hvilken liste er det.
+
+### Aktiver input.
+Ny data til brugeren for at ændre.
+
+### Nyt input.
+Venter på brugeren trykker enter, nyt input kommer frem.
+
+### todo list.
+Når brugeren har skrevet input vise todo list.
+
+## Tilføj knap.
+Hvad er for en liste.
+
+### Informationer.
+Når du trykker på knappen skal der gerne komme information med data.
+
+### Funktion.
+Tilføjer liste.
+
+### Opdateres.
+Når brugeren trykker + tegn vise todo list.
+
+## Dark og light mode.
+Hvad er det for en list
+
+### Input.
+Nyt data med skift til burgeren og mulighed for at ændre. Skifter fra lys til mørke på skærmen.
+
+### Knappen.
+Venter på at  brugeren trykker på knappen.
+
+### Opdatering
+Brugeren kan se data med skift til lyse og mørk på skærmen.
+
+
 
 
 
