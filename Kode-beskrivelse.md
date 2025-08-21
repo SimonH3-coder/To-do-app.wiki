@@ -27,10 +27,10 @@ Du står med en liste med data. Hvis det er sikkert at åben listen med data gø
 Hvis data liste er åben for, ellers så prøv at sende data liste igen.
 
 ### Sidenote forklaring:
-Er der data, sendes til frontpage
-Hvis der ikke er data, laves en ny list
-Hvis der ikke er data, sendes til frontpage.
-Hvis der er data findes nyt frem og sendes videre.
+* Er der data, sendes til frontpage
+* Hvis der ikke er data, laves en ny list
+* Hvis der ikke er data, sendes til frontpage.
+* Hvis der er data findes nyt frem og sendes videre.
 
 # Træffelse mellem muligheder (switch og generelt)
 
