@@ -50,6 +50,7 @@ Du undersøger eventlisten og vælger den rette, som passer til data.
     Se hvilken liste og eventlist det er.
     Hvis evenlist(slet), så sletter den.
     Hvis eventlist(skriv), så skriver/ændre den.
+    Hvis eventlist (tilføj), tilføjes en ny list på skærmebillede.
     Hvis eventlist(dark og light mode), så der skiftes mellem dark og light mode.
 
 Der er tre måder at tænke kode på - data, derfor vurdere eller tilføje dat, derefter laves der lister med flere muligheder.
