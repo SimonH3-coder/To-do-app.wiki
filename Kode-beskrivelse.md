@@ -18,7 +18,7 @@ Så længe der er behov for nogen der mangler data, forsæt med at dele rundt.
 # Valg med regler og betingelser (if/Else)
 
 ### Hvad drejer det sig om?
-Det handler om at beslutte et valg i forhold til data, afhængig  hvordan data udsendende er.
+Det handler om at beslutte et valg i forhold til data, afhængig  hvordan data udsendenderen er.
 
 ### Dagligdags eksempel:
 Du står med en liste med data. Hvis det er sikkert at åben listen med data gør det. Hvis data liste er slukket/nede forsøger du igen.
