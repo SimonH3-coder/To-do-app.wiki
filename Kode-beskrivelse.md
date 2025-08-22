@@ -53,7 +53,7 @@ Du undersøger eventlisten og vælger den rette, som passer til data.
     Hvis eventlist (tilføj), tilføjes en ny list på skærmebillede.
     Hvis eventlist(dark og light mode), så der skiftes mellem dark og light mode.
 
-Der er tre måder at tænke kode på - data, derfor vurdere eller tilføje dat, derefter laves der lister med flere muligheder.
+Der er tre måder at tænke kode på - data, derfor vurdere eller tilføje data, derefter laves der lister med flere muligheder.
 Det er vigtig der beskrives og hvordan det virker.
 Denne metode bruges bl.a. i pseudokode (som f.eks. er en opskrift på hvad koden skal gøre) og er en del af et program, hvor vi kontroller, hvad der foregår, når brugeren anvender det. 
 
