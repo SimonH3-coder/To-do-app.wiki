@@ -69,7 +69,7 @@ Hvor slettes den fra og hvor slettes dataen.
 Funktion slet liste.
 
 ### Mono opdateres.
-Brugeren kan se den data der slette.
+Brugeren kan se den data der er slette.
 
 
 ## Edith list knap.
